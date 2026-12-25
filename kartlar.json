@@ -1,0 +1,521 @@
+{
+  "aciklama": "Uygulamanın tanıdığı bankalar ve kartlar. 'kaynaklar' dolu olan bankaların kampanyaları otomatik çekilir; boş olanlar 'yakında' olarak görünür. Yeni kart için ilgili bankanın 'kartlar' listesine benzersiz id ile satır ekleyin.",
+  "bankalar": [
+    {
+      "id": "akbank",
+      "ad": "Akbank",
+      "program": "Axess / Wings",
+      "kaynaklar": [
+        "wings",
+        "axess"
+      ],
+      "katilim_uygulamasi": "Juzdan",
+      "kartlar": [
+        {
+          "id": "ak_axess",
+          "ad": "Axess"
+        },
+        {
+          "id": "ak_wings",
+          "ad": "Wings"
+        },
+        {
+          "id": "ak_wings_black",
+          "ad": "Wings Black"
+        },
+        {
+          "id": "ak_free",
+          "ad": "Akbank Free"
+        }
+      ],
+      "renk": "#E30613"
+    },
+    {
+      "id": "albaraka",
+      "ad": "Albaraka Türk",
+      "program": "Kredi Kartı",
+      "renk": "#00843D",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "albaraka_1",
+          "ad": "Albaraka Kredi Kartı"
+        }
+      ]
+    },
+    {
+      "id": "alternatif",
+      "ad": "Alternatif Bank",
+      "program": "Kredi Kartı",
+      "renk": "#E2231A",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "alternatif_1",
+          "ad": "Alternatif Bank Kredi Kartı"
+        }
+      ]
+    },
+    {
+      "id": "anadolubank",
+      "ad": "Anadolubank",
+      "program": "World",
+      "renk": "#00529B",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "anadolubank_1",
+          "ad": "Anadolubank Worldcard"
+        }
+      ]
+    },
+    {
+      "id": "cepteteb",
+      "ad": "CEPTETEB",
+      "program": "Bonus",
+      "renk": "#00A651",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "cepteteb_1",
+          "ad": "CEPTETEB Bonus"
+        }
+      ]
+    },
+    {
+      "id": "denizbank",
+      "ad": "DenizBank",
+      "program": "Bonus",
+      "renk": "#00A0DF",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "denizbank_1",
+          "ad": "DenizBank Bonus"
+        },
+        {
+          "id": "denizbank_2",
+          "ad": "DenizBank Bonus Platinum"
+        },
+        {
+          "id": "denizbank_3",
+          "ad": "DenizBank Black"
+        }
+      ]
+    },
+    {
+      "id": "enpara",
+      "ad": "Enpara.com",
+      "program": "Kredi Kartı",
+      "renk": "#6B2C91",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "enpara_1",
+          "ad": "Enpara.com Kredi Kartı"
+        }
+      ]
+    },
+    {
+      "id": "fibabanka",
+      "ad": "Fibabanka",
+      "program": "Kredi Kartı",
+      "renk": "#003C71",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "fibabanka_1",
+          "ad": "Fibabanka Kredi Kartı"
+        }
+      ]
+    },
+    {
+      "id": "garanti",
+      "ad": "Garanti BBVA",
+      "program": "Bonus",
+      "renk": "#1B8A3A",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "BonusFlaş",
+      "kartlar": [
+        {
+          "id": "garanti_1",
+          "ad": "Bonus"
+        },
+        {
+          "id": "garanti_2",
+          "ad": "Bonus Gold"
+        },
+        {
+          "id": "garanti_3",
+          "ad": "Bonus Platinum"
+        },
+        {
+          "id": "garanti_4",
+          "ad": "Bonus Flexi"
+        },
+        {
+          "id": "garanti_5",
+          "ad": "Money Bonus"
+        },
+        {
+          "id": "garanti_6",
+          "ad": "Shop&Fly"
+        },
+        {
+          "id": "garanti_7",
+          "ad": "Miles&Smiles Garanti BBVA"
+        },
+        {
+          "id": "garanti_8",
+          "ad": "Bonus Genç"
+        }
+      ]
+    },
+    {
+      "id": "getirfinans",
+      "ad": "getirfinans",
+      "program": "Kredi Kartı",
+      "renk": "#5D3EBC",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "getirfinans_1",
+          "ad": "getirfinans Kredi Kartı"
+        }
+      ]
+    },
+    {
+      "id": "halkbank",
+      "ad": "Halkbank",
+      "program": "Paraf",
+      "renk": "#005CA9",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "Paraf Mobil",
+      "kartlar": [
+        {
+          "id": "halkbank_1",
+          "ad": "Paraf"
+        },
+        {
+          "id": "halkbank_2",
+          "ad": "Paraf Gold"
+        },
+        {
+          "id": "halkbank_3",
+          "ad": "Paraf Platinum"
+        },
+        {
+          "id": "halkbank_4",
+          "ad": "Parafly"
+        },
+        {
+          "id": "halkbank_5",
+          "ad": "Paraf Genç"
+        }
+      ]
+    },
+    {
+      "id": "hsbc",
+      "ad": "HSBC",
+      "program": "Advantage",
+      "renk": "#DB0011",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "hsbc_1",
+          "ad": "HSBC Advantage"
+        },
+        {
+          "id": "hsbc_2",
+          "ad": "HSBC Advantage Premier"
+        }
+      ]
+    },
+    {
+      "id": "ing",
+      "ad": "ING",
+      "program": "Bonus",
+      "renk": "#FF6200",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "ing_1",
+          "ad": "ING Bonus Kart"
+        }
+      ]
+    },
+    {
+      "id": "isbank",
+      "ad": "İş Bankası",
+      "program": "Maximum / Maximiles",
+      "kaynaklar": [
+        "maximum",
+        "maximiles"
+      ],
+      "katilim_uygulamasi": "Maximum Mobil / İşCep",
+      "kartlar": [
+        {
+          "id": "is_maximum",
+          "ad": "Maximum Kart"
+        },
+        {
+          "id": "is_maximum_platinum",
+          "ad": "Maximum Platinum"
+        },
+        {
+          "id": "is_maximiles",
+          "ad": "Maximiles"
+        },
+        {
+          "id": "is_maximiles_black",
+          "ad": "Maximiles Black"
+        },
+        {
+          "id": "is_privia",
+          "ad": "Privia"
+        }
+      ],
+      "renk": "#0B4EA2"
+    },
+    {
+      "id": "kuveytturk",
+      "ad": "Kuveyt Türk",
+      "program": "Sağlam Kart",
+      "renk": "#00704A",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "kuveytturk_1",
+          "ad": "Sağlam Kart"
+        }
+      ]
+    },
+    {
+      "id": "odeabank",
+      "ad": "Odeabank",
+      "program": "Axess",
+      "renk": "#7A1F3D",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "odeabank_1",
+          "ad": "Bank'O Card Axess"
+        }
+      ]
+    },
+    {
+      "id": "on",
+      "ad": "ON Dijital",
+      "program": "Kredi Kartı",
+      "renk": "#111111",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "on_1",
+          "ad": "ON Kredi Kartı"
+        }
+      ]
+    },
+    {
+      "id": "qnb",
+      "ad": "QNB",
+      "program": "CardFinans",
+      "renk": "#5B2C83",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "QNB Mobil",
+      "kartlar": [
+        {
+          "id": "qnb_1",
+          "ad": "CardFinans"
+        },
+        {
+          "id": "qnb_2",
+          "ad": "CardFinans Fix"
+        },
+        {
+          "id": "qnb_3",
+          "ad": "QNB GO"
+        },
+        {
+          "id": "qnb_4",
+          "ad": "Miles&Smiles QNB"
+        },
+        {
+          "id": "qnb_5",
+          "ad": "QNB First"
+        }
+      ]
+    },
+    {
+      "id": "sekerbank",
+      "ad": "Şekerbank",
+      "program": "Bonus",
+      "renk": "#0072BC",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "sekerbank_1",
+          "ad": "Şekerbank Bonus"
+        }
+      ]
+    },
+    {
+      "id": "teb",
+      "ad": "TEB",
+      "program": "Bonus",
+      "renk": "#00A651",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "teb_1",
+          "ad": "TEB Bonus"
+        },
+        {
+          "id": "teb_2",
+          "ad": "TEB Bonus Platinum"
+        }
+      ]
+    },
+    {
+      "id": "turkiyefinans",
+      "ad": "Türkiye Finans",
+      "program": "Bonus",
+      "renk": "#E30A17",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "turkiyefinans_1",
+          "ad": "Happy Card"
+        }
+      ]
+    },
+    {
+      "id": "vakifkatilim",
+      "ad": "Vakıf Katılım",
+      "program": "Kredi Kartı",
+      "renk": "#C8A200",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "vakifkatilim_1",
+          "ad": "Vakıf Katılım Kredi Kartı"
+        }
+      ]
+    },
+    {
+      "id": "vakifbank",
+      "ad": "VakıfBank",
+      "program": "World",
+      "renk": "#F2A900",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "VakıfBank Mobil",
+      "kartlar": [
+        {
+          "id": "vakifbank_1",
+          "ad": "VakıfBank Worldcard"
+        },
+        {
+          "id": "vakifbank_2",
+          "ad": "VakıfBank Platinum"
+        },
+        {
+          "id": "vakifbank_3",
+          "ad": "Rail&Miles"
+        }
+      ]
+    },
+    {
+      "id": "yapikredi",
+      "ad": "Yapı Kredi",
+      "program": "World",
+      "kaynaklar": [
+        "world"
+      ],
+      "katilim_uygulamasi": "World Mobil",
+      "kartlar": [
+        {
+          "id": "yk_world",
+          "ad": "World (Classic / Gold)"
+        },
+        {
+          "id": "yk_world_platinum",
+          "ad": "World Platinum"
+        },
+        {
+          "id": "yk_adios",
+          "ad": "Adios"
+        },
+        {
+          "id": "yk_adios_premium",
+          "ad": "Adios Premium"
+        },
+        {
+          "id": "yk_crystal",
+          "ad": "Crystal"
+        },
+        {
+          "id": "yk_play",
+          "ad": "Play"
+        }
+      ],
+      "renk": "#1C3F94"
+    },
+    {
+      "id": "ziraat",
+      "ad": "Ziraat Bankası",
+      "program": "Bankkart",
+      "renk": "#C8102E",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "Ziraat Mobil",
+      "kartlar": [
+        {
+          "id": "ziraat_1",
+          "ad": "Bankkart"
+        },
+        {
+          "id": "ziraat_2",
+          "ad": "Bankkart Combo"
+        },
+        {
+          "id": "ziraat_3",
+          "ad": "Bankkart Jest"
+        },
+        {
+          "id": "ziraat_4",
+          "ad": "Bankkart Genç"
+        }
+      ]
+    },
+    {
+      "id": "ziraatkatilim",
+      "ad": "Ziraat Katılım",
+      "program": "Bankkart",
+      "renk": "#00843D",
+      "kaynaklar": [],
+      "katilim_uygulamasi": "",
+      "kartlar": [
+        {
+          "id": "ziraatkatilim_1",
+          "ad": "Ziraat Katılım Bankkart"
+        }
+      ]
+    }
+  ]
+}
