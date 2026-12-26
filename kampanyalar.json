@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "ornek": false,
- "guncelleme": "2026-12-26T11:20:40",
+ "guncelleme": "2026-12-26T11:37:43",
  "kampanyalar": [
   {
    "id": "7b077b34dbf8",
@@ -20979,6 +20979,39 @@
    "haric_notu": "Worldpuan ile yapılan alışverişler, Chippin harcamaları ve mail order işlemleri kampanyaya dahil değildir."
   },
   {
+   "id": "ba635bb17989",
+   "banka": "yapikredi",
+   "kaynak": "world",
+   "url": "https://www.worldcard.com.tr/kampanyalar/yilbasi-alisverislerinize-3000-tlye-varan-worldpuan",
+   "gorsel": "https://www.worldcard.com.tr/assets/images/world-og.jpg",
+   "baslik": "Yılbaşı alışverişlerinize 3.000 TL’ye varan Worldpuan",
+   "ozet": "Belirli sektörlerden ve e-ticaret sitelerinden yapacağınız 3.000 TL ve üzeri harcamalardan sonraki her 3.000 TL ve üzeri işlem için 175 TL, Pay ile yapılanlarda ise ek 25 TL Worldpuan kazanın.",
+   "kategori": "eticaret",
+   "markalar": [
+    "Amazon.com.tr",
+    "Dolap.com",
+    "Hepsiburada",
+    "Idefix",
+    "n11",
+    "PttAVM",
+    "Trendyol",
+    "TrendyolMilla"
+   ],
+   "fiziki_magaza": true,
+   "online": true,
+   "odul_turu": "puan",
+   "odul_metni": "3.000 TL'ye varan Worldpuan",
+   "min_harcama_tl": 3000,
+   "odul_tutari_tl": 3000,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": false,
+   "katilim_yolu": null,
+   "tum_kartlar": true,
+   "gecerli_kart_idleri": [],
+   "haric_notu": null
+  },
+  {
    "id": "db299196da98",
    "banka": "isbank",
    "kaynak": "maximiles",
@@ -25220,6 +25253,232 @@
     "is_maximiles_black"
    ],
    "haric_notu": "Maximum, Maximum Platinum ve Privia kartları ile ilk olmayan siparişler kapsam dışı."
+  },
+  {
+   "id": "55a2d88390ce",
+   "banka": "isbank",
+   "kaynak": "maximiles",
+   "url": "https://www.maximiles.com.tr/kampanyalar/n11-de-5-taksit-firsati",
+   "gorsel": "https://www.maximiles.com.tr/medium/Campaign/Image/e17524ce-9589-4180-894e-d75e2710f60e",
+   "baslik": "n11'de 5 Taksit Fırsatı",
+   "ozet": "Maximiles Kart ile n11 alışverişlerinde 5 taksit fırsatı sunulmaktadır.",
+   "kategori": "eticaret",
+   "markalar": [
+    "n11"
+   ],
+   "fiziki_magaza": false,
+   "online": true,
+   "odul_turu": "taksit",
+   "odul_metni": "5 taksit",
+   "min_harcama_tl": null,
+   "odul_tutari_tl": null,
+   "baslangic": null,
+   "bitis": null,
+   "katilim_gerekli": false,
+   "katilim_yolu": null,
+   "tum_kartlar": false,
+   "gecerli_kart_idleri": [
+    "is_maximiles"
+   ],
+   "haric_notu": null
+  },
+  {
+   "id": "cfc3e5bfecb7",
+   "banka": "isbank",
+   "kaynak": "maximiles",
+   "url": "https://www.maximiles.com.tr/kampanyalar/market-harcamalariniza-600-tl-ye-varan-maxipuan",
+   "gorsel": "https://www.maximiles.com.tr/medium/Campaign/Image/34bf41aa-0de3-42a5-a587-52ef95b8fd2f",
+   "baslik": "Market Harcamalarınıza 600 TL'ye Varan MaxiPuan",
+   "ozet": "Maximum Mobil veya İşCep üzerinden katılarak market harcamalarınızdan MaxiPuan kazanabilirsiniz.",
+   "kategori": "market",
+   "markalar": [],
+   "fiziki_magaza": true,
+   "online": true,
+   "odul_turu": "puan",
+   "odul_metni": "600 TL'ye varan MaxiPuan",
+   "min_harcama_tl": null,
+   "odul_tutari_tl": 600,
+   "baslangic": null,
+   "bitis": null,
+   "katilim_gerekli": true,
+   "katilim_yolu": "Maximum Mobil veya İşCep üzerinden katılım",
+   "tum_kartlar": false,
+   "gecerli_kart_idleri": [
+    "is_maximum",
+    "is_maximum_platinum",
+    "is_maximiles",
+    "is_maximiles_black",
+    "is_privia"
+   ],
+   "haric_notu": null
+  },
+  {
+   "id": "56110b6929b5",
+   "banka": "isbank",
+   "kaynak": "maximiles",
+   "url": "https://www.maximiles.com.tr/kampanyalar/hepsiburada-da-600-tl-maxipuan",
+   "gorsel": "https://www.maximiles.com.tr/medium/Campaign/Image/c869bcbd-4dbd-471a-9249-54318e0ed7eb",
+   "baslik": "Hepsiburada'da 600 TL MaxiPuan",
+   "ozet": "Maximiles Kart ile Hepsiburada'dan yapılan alışverişlerde MaxiPuan kazanılır.",
+   "kategori": "eticaret",
+   "markalar": [
+    "Hepsiburada"
+   ],
+   "fiziki_magaza": false,
+   "online": true,
+   "odul_turu": "puan",
+   "odul_metni": "600 TL'ye varan MaxiPuan",
+   "min_harcama_tl": null,
+   "odul_tutari_tl": 600,
+   "baslangic": null,
+   "bitis": null,
+   "katilim_gerekli": false,
+   "katilim_yolu": null,
+   "tum_kartlar": false,
+   "gecerli_kart_idleri": [
+    "is_maximiles",
+    "is_maximiles_black"
+   ],
+   "haric_notu": null
+  },
+  {
+   "id": "cc0582f79ed7",
+   "banka": "isbank",
+   "kaynak": "maximiles",
+   "url": "https://www.maximiles.com.tr/kampanyalar/evidea-magazalarinda-7-taksit-firsati",
+   "gorsel": "https://www.maximiles.com.tr/medium/Campaign/Image/cfe79967-36ae-47d8-b7cb-b3efdd51614d",
+   "baslik": "Evidea Mağazalarında 7 Taksit Fırsatı",
+   "ozet": "Evidea mağazalarından ve web sitesinden yapılan alışverişlerde taksit imkanı sunulur.",
+   "kategori": "mobilya",
+   "markalar": [
+    "Evidea"
+   ],
+   "fiziki_magaza": true,
+   "online": true,
+   "odul_turu": "taksit",
+   "odul_metni": "7 taksit",
+   "min_harcama_tl": null,
+   "odul_tutari_tl": null,
+   "baslangic": null,
+   "bitis": null,
+   "katilim_gerekli": false,
+   "katilim_yolu": null,
+   "tum_kartlar": false,
+   "gecerli_kart_idleri": [
+    "is_maximiles",
+    "is_maximiles_black"
+   ],
+   "haric_notu": null
+  },
+  {
+   "id": "7a547200edc2",
+   "banka": "isbank",
+   "kaynak": "maximiles",
+   "url": "https://www.maximiles.com.tr/kampanyalar/yeni-yila-ozel-e-ticaret-indirim-kampanyasi",
+   "gorsel": "https://www.maximiles.com.tr/medium/Campaign/Image/1dc2719f-f956-4821-9eae-75ec084f69ca",
+   "baslik": "Yeni Yıla Özel E-ticaret İndirim Kampanyası",
+   "ozet": "Seçili e-ticaret firmalarından yapılan taksitli alışverişlerde indirim uygulanır.",
+   "kategori": "eticaret",
+   "markalar": [],
+   "fiziki_magaza": false,
+   "online": true,
+   "odul_turu": "indirim",
+   "odul_metni": "1.000 TL indirim",
+   "min_harcama_tl": null,
+   "odul_tutari_tl": 1000,
+   "baslangic": null,
+   "bitis": null,
+   "katilim_gerekli": false,
+   "katilim_yolu": null,
+   "tum_kartlar": false,
+   "gecerli_kart_idleri": [
+    "is_maximiles",
+    "is_maximiles_black"
+   ],
+   "haric_notu": null
+  },
+  {
+   "id": "d01095585aef",
+   "banka": "isbank",
+   "kaynak": "maximiles",
+   "url": "https://www.maximiles.com.tr/kampanyalar/pazarama-online-alisveris-te-2-ay-erteleme-firsati",
+   "gorsel": "https://www.maximiles.com.tr/medium/Campaign/Image/a7b9848a-4ebd-4eb3-a50b-290c15fdd0fe",
+   "baslik": "Pazarama Online Alışveriş'te 2 Ay Erteleme Fırsatı",
+   "ozet": "Pazarama Online üzerinden yapılan 3 ve 6 taksitli alışverişlerde ödemeler 2 ay ertelenir.",
+   "kategori": "eticaret",
+   "markalar": [
+    "Pazarama"
+   ],
+   "fiziki_magaza": false,
+   "online": true,
+   "odul_turu": "taksit",
+   "odul_metni": "2 ay erteleme",
+   "min_harcama_tl": null,
+   "odul_tutari_tl": null,
+   "baslangic": null,
+   "bitis": null,
+   "katilim_gerekli": false,
+   "katilim_yolu": null,
+   "tum_kartlar": false,
+   "gecerli_kart_idleri": [
+    "is_maximiles",
+    "is_maximiles_black"
+   ],
+   "haric_notu": null
+  },
+  {
+   "id": "e387c7b86332",
+   "banka": "isbank",
+   "kaynak": "maximiles",
+   "url": "https://www.maximiles.com.tr/kampanyalar/turk-hava-yollarinda-pesin-fiyatina-6-taksit",
+   "gorsel": "https://www.maximiles.com.tr/medium/Campaign/Image/75f53d09-6896-4c70-90d9-b6a55c226250",
+   "baslik": "Türk Hava Yolları'nda 6 Taksit Fırsatı",
+   "ozet": "Maximiles kart sahipleri, turkishairlines.com üzerinden yapacakları yurt içi bilet alımlarında taksit imkanından yararlanmaktadır.",
+   "kategori": "seyahat",
+   "markalar": [
+    "Türk Hava Yolları"
+   ],
+   "fiziki_magaza": false,
+   "online": true,
+   "odul_turu": "taksit",
+   "odul_metni": "Yurt içi uçuşlarda 2 ila 6 taksit fırsatı",
+   "min_harcama_tl": null,
+   "odul_tutari_tl": null,
+   "baslangic": null,
+   "bitis": null,
+   "katilim_gerekli": false,
+   "katilim_yolu": null,
+   "tum_kartlar": false,
+   "gecerli_kart_idleri": [
+    "is_maximiles"
+   ],
+   "haric_notu": null
+  },
+  {
+   "id": "2634eaab4bf8",
+   "banka": "isbank",
+   "kaynak": "maximiles",
+   "url": "https://www.maximiles.com.tr/kampanyalar/maximilesinizla-market-alisverislerinize-400-tl-maxipuan",
+   "gorsel": "https://www.maximiles.com.tr/medium/Campaign/Image/fa46cfcc-02e7-49fd-a8bc-31c4604a6ab2",
+   "baslik": "Market Alışverişlerinize 400 TL Varan MaxiPuan",
+   "ozet": "Maximiles ile anlaşmalı marketlerden yapılan tek seferlik harcamalarda MaxiPuan kazanılmaktadır.",
+   "kategori": "market",
+   "markalar": [],
+   "fiziki_magaza": true,
+   "online": true,
+   "odul_turu": "puan",
+   "odul_metni": "400 TL'ye varan MaxiPuan",
+   "min_harcama_tl": 3000,
+   "odul_tutari_tl": 400,
+   "baslangic": null,
+   "bitis": null,
+   "katilim_gerekli": true,
+   "katilim_yolu": "Maximum Mobil veya İşCep",
+   "tum_kartlar": false,
+   "gecerli_kart_idleri": [
+    "is_maximiles"
+   ],
+   "haric_notu": null
   }
  ]
 }
