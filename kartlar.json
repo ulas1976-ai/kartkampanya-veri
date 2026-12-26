@@ -141,7 +141,9 @@
       "ad": "Garanti BBVA",
       "program": "Bonus",
       "renk": "#1B8A3A",
-      "kaynaklar": [],
+      "kaynaklar": [
+        "bonus"
+      ],
       "katilim_uygulamasi": "BonusFlaş",
       "kartlar": [
         {
